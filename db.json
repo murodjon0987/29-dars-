@@ -1,0 +1,36 @@
+{
+  "Carts": [
+    {
+      "id": 1,
+      "title": "Cappuccino",
+      "price": 8.50,
+      "sarlavha": "Coffee 50% | Milk 50%",
+      "image": "/image/Rectangle 7 (1).png",
+      "button": "Order Now"
+    },
+    {
+      "id": 2,
+      "title": "Chai Latte",
+      "price": 8.50,
+      "sarlavha": "Coffee 50% | Milk 50%",
+      "image": "/image/Rectangle 9.png",
+      "button": "Order Now"
+    },
+    {
+      "id": 3,
+      "title": "Macchiato",
+      "price": 8.50,
+      "sarlavha": "Coffee 50% | Milk 50%",
+      "image": "/image/Rectangle 11.png",
+      "button": "Order Now"
+    },
+    {
+      "id": 4,
+      "title": "Expresso",
+      "price": 8.50,
+      "sarlavha": "Coffee 50% | Milk 50%",
+      "image": "/image/Rectangle 13.png",
+      "button": "Order Now"
+    }
+  ]
+}
