@@ -420,7 +420,8 @@ footer {
   flex-direction: column;
   padding-top: +10px;
   background-color: #239c9a;
-  border: 5px solid ;
+  border: 1px solid;
+  padding-top: +50px;
 }
 
 .ism {
